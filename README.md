@@ -15,10 +15,6 @@ I have completed the **IBM Data Analyst Professional Certificate**, deepening my
 
 ---
 
-## 🛠️ Technical Skills
-
-## 🛠️ Skills & Tools
-
 | **Category** | **Skills & Tools** |
 |---|---|
 | **Administrative & Executive Support** | Calendar Management, Inbox Management, Document Preparation, Travel Coordination, Meeting Scheduling |
