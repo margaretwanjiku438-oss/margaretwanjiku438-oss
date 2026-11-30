@@ -1,9 +1,15 @@
 # Hi, I'm Margaret Wanjiku 👋
-### Business Operations & Data Analytics | Virtual Assistant & Lead Generation | Excel • Power BI • SQL • Python
 
----
+### Virtual Assistant | Executive Assistant | Operations Coordinator
 
-I am a detail-oriented data analyst with a foundation in **marketing, business operations, and hospitality management**. With over 7 years of leadership experience across retail, F&B, and resort environments, I bring a rare combination of **real-world business context and growing technical expertise** in data analysis.
+I am a business operations and administrative support professional with over 7 years of experience in hospitality, retail and F&B environments. My background in team leadership, customer service and day-to-day operations has equipped me with strong organisational, communication, problem-solving and coordination skills.
+
+I support businesses and professionals with administrative tasks, operational coordination, customer service, documentation, research and workflow management. I also bring practical technical skills in **Microsoft Excel, Google Workspace, CRM platforms, Make.com and n8n**, enabling me to manage information effectively, streamline repetitive processes and support more efficient business operations.
+
+With a **Bachelor of Commerce in Marketing** and the **IBM Data Analyst Professional Certificate**, I combine business understanding with data and technology skills to deliver organised, reliable and results-oriented support.
+
+My focus is on helping businesses stay organised, improve workflows and manage their day-to-day operations more effectively.
+
 
 I have completed the **IBM Data Analyst Professional Certificate**, deepening my skills in SQL, Python, data visualization, and business intelligence — with the goal of translating operational data into clear, actionable insights.
 
@@ -11,21 +17,57 @@ I have completed the **IBM Data Analyst Professional Certificate**, deepening my
 
 ## 🛠️ Technical Skills
 
-| Category | Tools & Technologies |
+## 🛠️ Skills & Tools
+
+| **Category** | **Skills & Tools** |
 |---|---|
-| **Data Analysis** | Microsoft Excel (Advanced), SQL, IBM Cognos |
-| **Visualization** | Power BI, Excel Dashboards, KPI Reporting |
-| **Databases** | SQL (Querying, Joins, Aggregations, Subqueries) |
-| **Productivity** | Google Workspace, Trello, Canva, MS Office Suite |
-| **Currently Learning** | Python (Pandas, NumPy), Jupyter Notebook |
-**Data Analysis & Visualization:** Microsoft Excel (Advanced), 
-Power BI, IBM Cognos Analytics, KPI Reporting, Dashboard Design
+| **Administrative & Executive Support** | Calendar Management, Inbox Management, Document Preparation, Travel Coordination, Meeting Scheduling |
+| **Business Operations** | Operations Coordination, SOP Creation, Process Documentation, Vendor Coordination, KPI Tracking |
+| **Customer Service** | Customer Enquiry Handling, Complaint Resolution, Follow-ups, Client Communication |
+| **Data & Reporting** | Microsoft Excel, Google Sheets, Data Entry, Data Cleaning, Reporting, Power BI |
+| **Workflow Automation** | n8n, Make.com, Workflow Design, Process Automation |
+| **CRM & Project Management** | Zoho CRM, Monday.com, Trello, Notion |
+| **Research & Lead Generation** | B2B Research, Lead Sourcing, Data Verification, Email Verification |
+| **E-commerce Support** | Order Processing, Product Listing Management, Inventory Tracking |
+| **Communication & Productivity** | Google Workspace, Microsoft Office, Slack, Microsoft Teams, Zoom, Canva |
+| **Additional Technical Skills** | SQL, Python (Pandas, NumPy), IBM Cognos Analytics |
+
+
 
 ## 🗂️ VA & Operations Portfolio
 
 Alongside my data analytics work, I bring **7+ years of hands-on experience** in Virtual Assistant, Operations Coordination, and Executive Support roles.
 
 | Repository | What's Inside |
+## ⚙️ Featured Automation Projects
+
+### 1. Customer Support Ticket Management Automation — n8n
+
+Automated customer support ticket management workflow designed to streamline ticket handling and tracking.
+
+- Captures and processes customer support requests.
+- Organises ticket information in Google Sheets.
+- Automates updates to support ticket records.
+- **Tools:** n8n, Google Sheets
+
+**Repository:** [Customer Support Ticket Management Automation](https://github.com/margaretwanjiku438-oss/customer-support-ticket-automation-n8n)
+
+### 2. Customer Follow-up & Feedback Automation — n8n
+
+End-to-end workflow that automates customer follow-ups after support issues are resolved and collects customer feedback.
+
+- Detects resolved support tickets.
+- Sends personalised follow-up emails with a feedback form link.
+- Records customer feedback in Google Sheets.
+- Includes duplicate follow-up prevention logic.
+- **Tools:** n8n, Gmail, Google Sheets
+
+**Repository:** [Customer Follow-up & Feedback Automation](https://github.com/margaretwanjiku438-oss/customer-follow-up-feedback-automation-n8n)
+
+---
+
+
+
 |---|---|
 | 🗂️ [va-operations-portfolio](https://github.com/margaretwanjiku438-oss/va-operations-portfolio) | SOP templates, Client Tracker, Travel Itinerary |
 | 🎯 [lead-generation-portfolio](https://github.com/margaretwanjiku438-oss/lead-generation-portfolio) | Verified B2B Lead Lists — US Founders & CEOs |
