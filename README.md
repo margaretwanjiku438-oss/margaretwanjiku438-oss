@@ -132,8 +132,10 @@ Analysed Amazon product data to explore product performance, pricing patterns, r
 - **IBM Data Analyst Professional Certificate**
 - **Certified Virtual Assistant Professional**
 
-### Professional Development & Virtual Experience
-- **Forage Virtual Experience Programmes**
+### Virtual Experience & Professional Development
+- **Excel Skills – Forage** | Completed October 12, 2026
+- **Data Labeling – Forage** | Completed September 2, 2026
+
 
 ## 📫 Let's Connect
 
