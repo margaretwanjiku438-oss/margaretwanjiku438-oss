@@ -34,7 +34,6 @@ I have completed the **IBM Data Analyst Professional Certificate**, deepening my
 
 Alongside my data analytics work, I bring **7+ years of hands-on experience** in Virtual Assistant, Operations Coordination, and Executive Support roles.
 
-| Repository | What's Inside |
 ## ⚙️ Featured Automation Projects
 
 ### 1. Customer Support Ticket Management Automation — n8n
