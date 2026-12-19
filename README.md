@@ -122,6 +122,19 @@ Analysed Amazon product data to explore product performance, pricing patterns, r
 
 ---
 
+## 🎓 Education & Certifications
+
+### Education
+- **Bachelor of Commerce (BCom) – Marketing**  
+  Egerton University | 2016
+
+### Professional Certifications
+- **IBM Data Analyst Professional Certificate**
+- **Certified Virtual Assistant Professional**
+
+### Professional Development & Virtual Experience
+- **Forage Virtual Experience Programmes**
+
 ## 📫 Let's Connect
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Margaret%20Wanjiku-0077B5?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/margaret-wanjiku2a6b7224a)
