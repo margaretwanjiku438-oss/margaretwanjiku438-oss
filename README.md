@@ -82,83 +82,44 @@ End-to-end workflow that automates customer follow-ups after support issues are 
 > technical execution.*
 
 ---
-## 📊 Featured Projects
-### 🛒 Retail Sales Analytics Dashboard — Power BI
-> Interactive Power BI dashboard analyzing 341,068 retail 
-sales records across suppliers, channels and product categories.
 
-- Built 5 DAX measures covering retail, warehouse and transfer channels
-- Top 10 suppliers identified — monthly trends and channel split visualized
-- Published to Power BI Service for live cloud access
-- **Tools:** Power BI Desktop, DAX, Power Query, Power BI Service
-### 👥 HR Analytics Project — SQL
-> Multi-table SQL analysis of 1,470 IBM HR employee records 
-using INNER JOINs, subqueries and window functions.
+## 📊 Data Analytics Projects
 
-- 10 business queries across 4 related tables
-- Sales highest attrition at 20.63% — R&D most stable at 13.84%
-- Company average salary 6,502 — top earners concentrated in R&D
-- **Tools:** SQL Server (SSMS), JOINs, Subqueries, Window Functions
-  
-### 🏦 Bank Marketing SQL Analysis — SQL
-- Built interactive enterprise BI dashboard analyzing 
-  11,162 customer records across job type, age group, 
-  monthly trends and deposit conversion patterns
-- Implemented interactive filters for dynamic 
-  stakeholder data exploration
-- Tools: IBM Cognos Analytics, Data Visualization, 
-  Dashboard Design
+A collection of data analytics projects demonstrating my ability to collect, clean, analyse, visualise, and interpret data to generate meaningful business insights and support data-driven decision-making.
 
-### 🏦 Bank Marketing Campaign Analysis — SQL
-> SQL analysis of 11,162 customer records uncovering conversion 
-patterns across job types, age groups, contact methods and 
-previous campaign outcomes.
+### 1. Retail Sales Analysis – Power BI
 
-- Wrote 6 business analysis queries in Microsoft SQL Server
-- Students convert at 74.72% — nearly double the overall average
-- Cellular contact method leads at 54.33% conversion rate
-- **Tools:** SQL Server (SSMS), CASE WHEN, GROUP BY, Aggregations
+**Tools:** Power BI, Excel
 
----
+Analysed retail sales data to identify sales trends, evaluate business performance, and present insights through interactive dashboards and visualisations.
 
-### 🏦 Bank Marketing Campaign Analysis — Excel
-> Comprehensive Excel analysis of 11,163 customer records with 
-interactive dashboard and pivot charts.
+### 2. HR Analytics – SQL
 
-- Built 5 pivot tables and interactive dashboard with KPI cards
-- Identified students as top converting segment at 75%
-- Subscribers hold 41% higher average balance than non-subscribers
-- **Tools:** Microsoft Excel, Pivot Tables, Pivot Charts, Dashboard Design
+**Tools:** SQL
 
----
+Explored human resources data using SQL to examine workforce trends, employee demographics, and key HR metrics.
 
-### 📊 Amazon Product Performance Dashboard — Power BI
-> Interactive Power BI dashboard analyzing 1,351 unique Amazon 
-products across pricing, discounts and ratings.
+### 3. Bank Marketing Campaign Analysis – SQL
 
-- Built KPI cards, bar charts, scatter plot and Top 10 table
-- Electronics leads in average price — Office Products leads in ratings
-- **Tools:** Power BI Desktop, DAX, Data Visualization
+**Tools:** SQL
 
----
+Analysed bank marketing campaign data using SQL to explore customer characteristics, campaign outcomes, and factors influencing customer responses.
 
-### 🍽️ Restaurant Sales Analysis — SQL
-> Multi-table SQL database with 6 business analysis queries 
-covering revenue, staff performance and menu popularity.
+### 4. Bank Marketing Campaign Dashboard – IBM Cognos Analytics
 
-- Peak hour identified as 12 noon — Beef Burger top selling item
-- Average order value KES 2,360 across 15 orders
-- **Tools:** SQL Server (SSMS), JOINs, Aggregations, DATEPART
+**Tools:** IBM Cognos Analytics
 
----
+Developed an interactive dashboard to present bank marketing campaign performance and communicate key findings through data visualisations.
 
-### 🛒 Amazon Product Analysis Dashboard — Excel
-> Excel dashboard analyzing Amazon product pricing, discounts 
-and customer engagement metrics.
+### 5. Amazon Product Analysis – Power BI & Excel
 
-- Built pivot tables, KPI cards and interactive slicers
-- Uncovered pricing trends and category performance insights
-- **Tools:** Microsoft Excel, Pivot Tables, Data Cleaning, Dashboard Design
+**Tools:** Power BI, Excel
+
+Analysed Amazon product data to explore product performance, pricing patterns, ratings, and customer review trends.
+
+### 6. Restaurant Sales Analysis – SQL
+
+**Tools:** SQL
 
 ---
 
